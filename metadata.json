@@ -1,0 +1,6 @@
+{
+  "name": "Marriage Age Calculator",
+  "description": "An installable offline Husband & Wife Marriage Age Calculator PWA supporting age-based and exact date-of-birth calculations in English and Odia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --navy-950: #0f1b33;
+  --navy-900: #1b2a4a;
+  --navy-800: #253860;
+  --navy-700: #334a78;
+  --navy-100: #eef1f7;
+  --navy-50: #f6f8fb;
+
+  --pink-700: #9d2853;
+  --pink-600: #b83766;
+  --pink-500: #d4537e;
+  --pink-300: #f2aec4;
+  --pink-200: #f7cad8;
+  --pink-100: #fce7ee;
+  --pink-50: #fdf4f7;
+
+  --border-subtle: #e5e8f0;
+  --text-primary: #1b2a4a;
+  --text-secondary: #51607a;
+  --text-muted: #6e7b94;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family:
+      "Segoe UI", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
+      "Nirmala UI", "Noto Sans Oriya", "Kohinoor Oriya", "Kalinga",
+      system-ui, sans-serif;
+    background-color: #ffffff;
+    color: var(--text-primary);
+  }
+
+  html[lang="or"] {
+    font-family:
+      "Nirmala UI", "Noto Sans Oriya", "Kohinoor Oriya", "Kalinga",
+      "Segoe UI", system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #ffffff;
+    min-height: 100vh;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-display {
+  font-family:
+    Georgia, "Palatino Linotype", "Book Antiqua", Palatino,
+    "Nirmala UI", "Noto Sans Oriya", serif;
+}
+
+html[lang="or"] .font-display {
+  font-family:
+    "Nirmala UI", "Noto Sans Oriya", "Kohinoor Oriya", "Kalinga",
+    system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean A4 Report Print Styling */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #1b2a4a !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
